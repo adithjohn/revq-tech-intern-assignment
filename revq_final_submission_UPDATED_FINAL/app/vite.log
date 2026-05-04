@@ -1,0 +1,9 @@
+
+> dev
+> vite --host 0.0.0.0 --host 0.0.0.0
+
+
+  VITE v8.0.10  ready in 383 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: http://172.28.0.12:5173/

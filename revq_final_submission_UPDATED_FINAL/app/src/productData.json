@@ -1,0 +1,874 @@
+[
+  {
+    "id": 1,
+    "name": "Yogabar Chocolate Chunk And Nuts Protein Bar 60g Pack of 1",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar chocolate chunk and nuts 60g pack 1",
+    "image_url": "https://im.swiggy.com/yogabar/ccn-60.jpg",
+    "platforms": [
+      {
+        "platform": "Swiggy Instamart",
+        "platform_name": "Yogabar Protein Bar | Chocolate Chunk & Nuts | 60g | Pack of 1",
+        "mrp": 100.0,
+        "selling_price": 72.0,
+        "discount_percent": 28.0,
+        "last_scraped_at": "1714291800",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      },
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Chocolate Chunk & Nuts Protein Bar (60 g)",
+        "mrp": 100.0,
+        "selling_price": 75.0,
+        "discount_percent": 25.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      },
+      {
+        "platform": "zepto.in",
+        "platform_name": "YOGABAR CHOCOLATE CHUNK NUTS PROTEIN BAR 60GM",
+        "mrp": 100.0,
+        "selling_price": 78.0,
+        "discount_percent": 22.0,
+        "last_scraped_at": "2026-04-28",
+        "live_pincodes": 7,
+        "total_pincodes": 7,
+        "out_of_stock_pincodes": []
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Yogabar Peanut Butter Chocolate Protein Bar 60g Pack of 1",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar peanut butter chocolate 60g pack 1",
+    "image_url": "https://cdn.blinkit.com/yogabar-pbc-60.jpg",
+    "platforms": [
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Peanut Butter Chocolate Protein Bar (60 g)",
+        "mrp": 100.0,
+        "selling_price": 70.0,
+        "discount_percent": 30.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      },
+      {
+        "platform": "zepto.in",
+        "platform_name": "YOGABAR PEANUT BUTTER CHOC PROTEIN BAR 60GM",
+        "mrp": 100.0,
+        "selling_price": 75.0,
+        "discount_percent": 25.0,
+        "last_scraped_at": "2026-04-28",
+        "live_pincodes": 7,
+        "total_pincodes": 7,
+        "out_of_stock_pincodes": []
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Yogabar Almond Fudge Protein Bar 60g Pack of 1",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar almond fudge 60g pack 1",
+    "image_url": null,
+    "platforms": [
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Almond Fudge Protein Bar (60 g)",
+        "mrp": 100.0,
+        "selling_price": 79.0,
+        "discount_percent": 21.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 5,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": [
+          "560066",
+          "560095",
+          "560103"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Yogabar Chocolate Chunk And Nuts Protein Bar 360g Pack of 6",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar chocolate chunk and nuts 360g pack 6",
+    "image_url": "https://im.swiggy.com/yogabar/ccn-60-p6.jpg",
+    "platforms": [
+      {
+        "platform": "Swiggy Instamart",
+        "platform_name": "Yogabar Protein Bar | Chocolate Chunk & Nuts | 60g | Pack of 6",
+        "mrp": 600.0,
+        "selling_price": 459.0,
+        "discount_percent": 23.5,
+        "last_scraped_at": "1714291800",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      },
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Chocolate Chunk & Nuts Protein Bar - Pack of 6 (360g)",
+        "mrp": 600.0,
+        "selling_price": 449.0,
+        "discount_percent": 25.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Yogabar Peanut Butter Chocolate Protein Bar 360g Pack of 6",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar peanut butter chocolate 360g pack 6",
+    "image_url": "https://cdn.blinkit.com/yogabar-pbc-60-p6.jpg",
+    "platforms": [
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Peanut Butter Chocolate Protein Bar - Pack of 6 (360g)",
+        "mrp": 600.0,
+        "selling_price": 449.0,
+        "discount_percent": 25.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      },
+      {
+        "platform": "zepto.in",
+        "platform_name": "YOGABAR PEANUT BUTTER CHOC BAR PACK OF 6 - 360GM",
+        "mrp": 600.0,
+        "selling_price": 469.0,
+        "discount_percent": 21.83,
+        "last_scraped_at": "2026-04-28",
+        "live_pincodes": 7,
+        "total_pincodes": 7,
+        "out_of_stock_pincodes": []
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Yogabar Almond Fudge Protein Bar 360g Pack of 6",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar almond fudge 360g pack 6",
+    "image_url": "https://im.swiggy.com/yogabar/alf-60-p6.jpg",
+    "platforms": [
+      {
+        "platform": "Swiggy Instamart",
+        "platform_name": "Yogabar Protein Bar | Almond Fudge | 60 g | Pack of 6",
+        "mrp": 600.0,
+        "selling_price": 469.0,
+        "discount_percent": 21.83,
+        "last_scraped_at": "1714291800",
+        "live_pincodes": 5,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": [
+          "560066",
+          "560095",
+          "560103"
+        ]
+      },
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Almond Fudge Protein Bar - Pack of 6 (360g)",
+        "mrp": 600.0,
+        "selling_price": 479.0,
+        "discount_percent": 20.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 5,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": [
+          "560066",
+          "560095",
+          "560103"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Yogabar Almond Fudge Protein Bar 720g Pack of 12",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar almond fudge 720g pack 12",
+    "image_url": "https://cdn.blinkit.com/yogabar-alf-60-p12.jpg",
+    "platforms": [
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Almond Fudge Protein Bar - Pack of 12 (720g)",
+        "mrp": 1200.0,
+        "selling_price": 899.0,
+        "discount_percent": 25.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 2,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": [
+          "560001",
+          "560066",
+          "560076",
+          "560095",
+          "560102",
+          "560103"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Yogabar Cranberry Energy Bar 38g Pack of 1",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar energy bar cranberry 38g pack 1",
+    "image_url": "https://cdn.blinkit.com/yogabar-meb-cran.jpg",
+    "platforms": [
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Multi Grain Energy Bar - Cranberry (38g x 6)",
+        "mrp": 240.0,
+        "selling_price": 189.0,
+        "discount_percent": 21.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Yogabar Mango Energy Bar 38g Pack of 1",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar energy bar mango 38g pack 1",
+    "image_url": "https://cdn.blinkit.com/yogabar-meb-mango.jpg",
+    "platforms": [
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Multi Grain Energy Bar - Mango (38g x 6)",
+        "mrp": 240.0,
+        "selling_price": 189.0,
+        "discount_percent": 21.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 5,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": [
+          "560066",
+          "560095",
+          "560103"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Yogabar Cranberry Dark Chocolate And Cranberry Dark Chocolate Muesli 400g Pack of 1",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar muesli cranberry dark chocolate and cranberry dark chocolate 400g pack 1",
+    "image_url": "https://im.swiggy.com/yogabar/muesli-dccran-400.jpg",
+    "platforms": [
+      {
+        "platform": "Swiggy Instamart",
+        "platform_name": "Yogabar Muesli | Dark Chocolate & Cranberry | 400g",
+        "mrp": 399.0,
+        "selling_price": 309.0,
+        "discount_percent": 22.56,
+        "last_scraped_at": "1714291800",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      },
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Dark Chocolate & Cranberry Muesli (400 g)",
+        "mrp": 399.0,
+        "selling_price": 299.0,
+        "discount_percent": 25.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Yogabar Cranberry Dark Chocolate And Cranberry Dark Chocolate Muesli 700g Pack of 1",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar muesli cranberry dark chocolate and cranberry dark chocolate 700g pack 1",
+    "image_url": "https://im.swiggy.com/yogabar/muesli-dccran-700.jpg",
+    "platforms": [
+      {
+        "platform": "Swiggy Instamart",
+        "platform_name": "Yogabar Muesli | Dark Chocolate & Cranberry | 700g",
+        "mrp": 599.0,
+        "selling_price": 469.0,
+        "discount_percent": 21.7,
+        "last_scraped_at": "1714291800",
+        "live_pincodes": 5,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": [
+          "560066",
+          "560095",
+          "560103"
+        ]
+      },
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Dark Chocolate & Cranberry Muesli (700 g)",
+        "mrp": 599.0,
+        "selling_price": 449.0,
+        "discount_percent": 25.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 5,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": [
+          "560066",
+          "560095",
+          "560103"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Yogabar Almond Crunch Muesli 400g Pack of 1",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar muesli almond crunch 400g pack 1",
+    "image_url": "https://im.swiggy.com/yogabar/muesli-almond-cashew-400.jpg",
+    "platforms": [
+      {
+        "platform": "Swiggy Instamart",
+        "platform_name": "Yogabar Almond + Cashew Crunch Muesli | 400g",
+        "mrp": 399.0,
+        "selling_price": 299.0,
+        "discount_percent": 25.06,
+        "last_scraped_at": "1714291800",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      },
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Almond Crunch Muesli (400 g)",
+        "mrp": 399.0,
+        "selling_price": 309.0,
+        "discount_percent": 23.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      },
+      {
+        "platform": "zepto.in",
+        "platform_name": "YOGABAR ALMOND CRUNCH MUESLI 400GM",
+        "mrp": 399.0,
+        "selling_price": 319.0,
+        "discount_percent": 20.05,
+        "last_scraped_at": "2026-04-28",
+        "live_pincodes": 7,
+        "total_pincodes": 7,
+        "out_of_stock_pincodes": []
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Yogabar Choco Almond Breakfast Cereal 400g Pack of 1",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar breakfast cereal choco almond 400g pack 1",
+    "image_url": "https://im.swiggy.com/yogabar/cereal-chocalm.jpg",
+    "platforms": [
+      {
+        "platform": "Swiggy Instamart",
+        "platform_name": "Yogabar Wholegrain Breakfast Cereal | Choco Almond | 400 g",
+        "mrp": 399.0,
+        "selling_price": 329.0,
+        "discount_percent": 17.54,
+        "last_scraped_at": "1714291800",
+        "live_pincodes": 5,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": [
+          "560066",
+          "560095",
+          "560103"
+        ]
+      },
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Wholegrain Breakfast Cereal - Choco Almond (400 g)",
+        "mrp": 399.0,
+        "selling_price": 319.0,
+        "discount_percent": 20.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 5,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": [
+          "560066",
+          "560095",
+          "560103"
+        ]
+      },
+      {
+        "platform": "zepto.in",
+        "platform_name": "YOGABAR WHOLEGRAIN CEREAL CHOCO ALMOND 400GM",
+        "mrp": 399.0,
+        "selling_price": 339.0,
+        "discount_percent": 15.04,
+        "last_scraped_at": "2026-04-28",
+        "live_pincodes": 5,
+        "total_pincodes": 7,
+        "out_of_stock_pincodes": [
+          "560095",
+          "560103"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Yogabar Crunchy Protein Bar 400g Pack of 1",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar crunchy 400g pack 1",
+    "image_url": "https://im.swiggy.com/yogabar/pb-crunchy.jpg",
+    "platforms": [
+      {
+        "platform": "Swiggy Instamart",
+        "platform_name": "Yogabar Natural Peanut Butter | Crunchy | 400g",
+        "mrp": 399.0,
+        "selling_price": 289.0,
+        "discount_percent": 27.57,
+        "last_scraped_at": "1714291800",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      },
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Peanut Butter - Crunchy (400 g)",
+        "mrp": 399.0,
+        "selling_price": 289.0,
+        "discount_percent": 28.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      },
+      {
+        "platform": "zepto.in",
+        "platform_name": "YOGABAR PEANUT BUTTER CRUNCHY 400GM",
+        "mrp": 399.0,
+        "selling_price": 299.0,
+        "discount_percent": 25.06,
+        "last_scraped_at": "2026-04-28",
+        "live_pincodes": 7,
+        "total_pincodes": 7,
+        "out_of_stock_pincodes": []
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Yogabar Smooth Protein Bar 400g Pack of 1",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar smooth 400g pack 1",
+    "image_url": "https://im.swiggy.com/yogabar/pb-smooth.jpg",
+    "platforms": [
+      {
+        "platform": "Swiggy Instamart",
+        "platform_name": "Yogabar Natural Peanut Butter | Smooth | 400g",
+        "mrp": 399.0,
+        "selling_price": 289.0,
+        "discount_percent": 27.57,
+        "last_scraped_at": "1714291800",
+        "live_pincodes": 7,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": [
+          "560066"
+        ]
+      },
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Peanut Butter - Smooth (400 g)",
+        "mrp": 399.0,
+        "selling_price": 289.0,
+        "discount_percent": 28.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      },
+      {
+        "platform": "zepto.in",
+        "platform_name": "YOGABAR PEANUT BUTTER SMOOTH 400GM",
+        "mrp": 399.0,
+        "selling_price": 299.0,
+        "discount_percent": 25.06,
+        "last_scraped_at": "2026-04-28",
+        "live_pincodes": 7,
+        "total_pincodes": 7,
+        "out_of_stock_pincodes": []
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Yogabar Dark Chocolate Protein Bar 400g Pack of 1",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar dark chocolate 400g pack 1",
+    "image_url": "https://cdn.blinkit.com/yogabar-pb-dark.jpg",
+    "platforms": [
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Dark Chocolate Peanut Butter (400 g)",
+        "mrp": 399.0,
+        "selling_price": 299.0,
+        "discount_percent": 25.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 3,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": [
+          "560001",
+          "560066",
+          "560095",
+          "560102",
+          "560103"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Yogabar Standard Rolled Oats 1000g Pack of 1",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar rolled oats standard 1000g pack 1",
+    "image_url": "https://im.swiggy.com/yogabar/oats-1kg.jpg",
+    "platforms": [
+      {
+        "platform": "Swiggy Instamart",
+        "platform_name": "Yogabar Wholegrain Rolled Oats | 1000g",
+        "mrp": 299.0,
+        "selling_price": 239.0,
+        "discount_percent": 20.07,
+        "last_scraped_at": "1714291800",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      },
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Wholegrain Rolled Oats (1 kg)",
+        "mrp": 299.0,
+        "selling_price": 229.0,
+        "discount_percent": 23.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      },
+      {
+        "platform": "zepto.in",
+        "platform_name": "YOGABAR ROLLED OATS 1KG",
+        "mrp": 299.0,
+        "selling_price": 249.0,
+        "discount_percent": 16.72,
+        "last_scraped_at": "2026-04-28",
+        "live_pincodes": 7,
+        "total_pincodes": 7,
+        "out_of_stock_pincodes": []
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Yogabar Double Cocoa Protein Bar 21g Pack of 6",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar double cocoa 21g pack 6",
+    "image_url": "https://cdn.blinkit.com/yogabar-21g-dcoc-p6.jpg",
+    "platforms": [
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar 21g Protein Bar - Double Cocoa (Pack of 6)",
+        "mrp": 720.0,
+        "selling_price": 599.0,
+        "discount_percent": 17.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 3,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": [
+          "560001",
+          "560066",
+          "560095",
+          "560102",
+          "560103"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Yogabar Variety Protein Bar 60g Pack of 6",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar variety 60g pack 6",
+    "image_url": "https://cdn.blinkit.com/yogabar-variety-p6.jpg",
+    "platforms": [
+      {
+        "platform": "blinkit",
+        "platform_name": "Yogabar Protein Bar Variety Pack - Chocolate Chunk & Peanut Butter (6 x 60g)",
+        "mrp": 600.0,
+        "selling_price": 459.0,
+        "discount_percent": 24.0,
+        "last_scraped_at": "2026-04-28T08:30:00Z",
+        "live_pincodes": 3,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": [
+          "560001",
+          "560066",
+          "560095",
+          "560102",
+          "560103"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Yogabar Peanut Butter Chocolate Protein Bar 0.36kg Pack of 6",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar peanut butter chocolate 0 36kg pack 6",
+    "image_url": "https://im.swiggy.com/yogabar/pbc-60-p6.jpg",
+    "platforms": [
+      {
+        "platform": "Swiggy Instamart",
+        "platform_name": "Yogabar Protein Bar | Peanut Butter Chocolate | Pack of 6",
+        "mrp": 600.0,
+        "selling_price": 449.0,
+        "discount_percent": 25.17,
+        "last_scraped_at": "1714291800",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Yogabar Cranberry Energy Bar 228g Pack of 6",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar energy bar cranberry 228g pack 6",
+    "image_url": "https://im.swiggy.com/yogabar/meb-cran.jpg",
+    "platforms": [
+      {
+        "platform": "Swiggy Instamart",
+        "platform_name": "Yogabar Multigrain Energy Bar | Cranberry | Pack of 6 | 228 g",
+        "mrp": 240.0,
+        "selling_price": 189.0,
+        "discount_percent": 21.25,
+        "last_scraped_at": "1714291800",
+        "live_pincodes": 8,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": []
+      },
+      {
+        "platform": "zepto.in",
+        "platform_name": "YOGABAR MULTIGRAIN BAR CRANBERRY PACK OF 6 - 228GM",
+        "mrp": 240.0,
+        "selling_price": 199.0,
+        "discount_percent": 17.08,
+        "last_scraped_at": "2026-04-28",
+        "live_pincodes": 5,
+        "total_pincodes": 7,
+        "out_of_stock_pincodes": [
+          "560095",
+          "560103"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Yogabar Standard Rolled Oats 400g Pack of 1",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar rolled oats standard 400g pack 1",
+    "image_url": "https://im.swiggy.com/yogabar/oats-400.jpg",
+    "platforms": [
+      {
+        "platform": "Swiggy Instamart",
+        "platform_name": "Yogabar Wholegrain Rolled Oats | 400g",
+        "mrp": 149.0,
+        "selling_price": 109.0,
+        "discount_percent": 26.85,
+        "last_scraped_at": "1714291800",
+        "live_pincodes": 5,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": [
+          "560066",
+          "560095",
+          "560103"
+        ]
+      },
+      {
+        "platform": "zepto.in",
+        "platform_name": "YOGABAR ROLLED OATS 400GM",
+        "mrp": 149.0,
+        "selling_price": 119.0,
+        "discount_percent": 20.13,
+        "last_scraped_at": "2026-04-28",
+        "live_pincodes": 5,
+        "total_pincodes": 7,
+        "out_of_stock_pincodes": [
+          "560095",
+          "560103"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Yogabar Variety Protein Bar 360g Pack of 6",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar variety 360g pack 6",
+    "image_url": "https://im.swiggy.com/yogabar/variety-p6.jpg",
+    "platforms": [
+      {
+        "platform": "Swiggy Instamart",
+        "platform_name": "Yogabar Protein Bar | Variety | 6 Bars Mixed | 360g",
+        "mrp": 600.0,
+        "selling_price": 449.0,
+        "discount_percent": 25.17,
+        "last_scraped_at": "1714291800",
+        "live_pincodes": 3,
+        "total_pincodes": 8,
+        "out_of_stock_pincodes": [
+          "560001",
+          "560066",
+          "560095",
+          "560102",
+          "560103"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Yogabar Chocolate Chunk And Nuts Protein Bar 60g Pack of 6",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar chocolate chunk and nuts 60g pack 6",
+    "image_url": "https://cdn.zeptonow.com/p/ygb-ccn-60-p6.png",
+    "platforms": [
+      {
+        "platform": "zepto.in",
+        "platform_name": "YOGABAR CHOC CHUNK NUTS BAR PACK OF 6 - 6X60GM",
+        "mrp": 600.0,
+        "selling_price": 480.0,
+        "discount_percent": 20.0,
+        "last_scraped_at": "2026-04-28",
+        "live_pincodes": 7,
+        "total_pincodes": 7,
+        "out_of_stock_pincodes": []
+      }
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Yogabar Almond Fudge Protein Bar 60g Pack of 6",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar almond fudge 60g pack 6",
+    "image_url": "https://cdn.zeptonow.com/p/ygb-alf-60-p6.png",
+    "platforms": [
+      {
+        "platform": "zepto.in",
+        "platform_name": "YOGABAR ALMOND FUDGE BAR PACK OF 6 - 6X60G",
+        "mrp": 600.0,
+        "selling_price": 489.0,
+        "discount_percent": 18.5,
+        "last_scraped_at": "2026-04-28",
+        "live_pincodes": 5,
+        "total_pincodes": 7,
+        "out_of_stock_pincodes": [
+          "560095",
+          "560103"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Yogabar Mango Energy Bar 228g Pack of 6",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar energy bar mango 228g pack 6",
+    "image_url": "https://cdn.zeptonow.com/p/ygb-meb-mango.png",
+    "platforms": [
+      {
+        "platform": "zepto.in",
+        "platform_name": "YOGABAR MULTIGRAIN BAR MANGO PACK OF 6 - 228GM",
+        "mrp": 240.0,
+        "selling_price": 209.0,
+        "discount_percent": 12.92,
+        "last_scraped_at": "2026-04-28",
+        "live_pincodes": 3,
+        "total_pincodes": 7,
+        "out_of_stock_pincodes": [
+          "560001",
+          "560095",
+          "560102",
+          "560103"
+        ]
+      }
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Yogabar Cranberry Dark Chocolate Muesli 400g Pack of 1",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar muesli cranberry dark chocolate 400g pack 1",
+    "image_url": "https://cdn.zeptonow.com/p/ygb-muesli-dccran-400.png",
+    "platforms": [
+      {
+        "platform": "zepto.in",
+        "platform_name": "YOGABAR DARK CHOC CRANBERRY MUESLI 400GM",
+        "mrp": 399.0,
+        "selling_price": 319.0,
+        "discount_percent": 20.05,
+        "last_scraped_at": "2026-04-28",
+        "live_pincodes": 7,
+        "total_pincodes": 7,
+        "out_of_stock_pincodes": []
+      }
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Yogabar Double Cocoa Protein Bar 20g Pack of 6",
+    "brand": "Yogabar",
+    "canonical_key": "yogabar protein bar double cocoa 20g pack 6",
+    "image_url": "https://cdn.zeptonow.com/p/ygb-p20-dcoc-p6.png",
+    "platforms": [
+      {
+        "platform": "zepto.in",
+        "platform_name": "YOGABAR 20G PROTEIN BAR DOUBLE COCOA PACK OF 6",
+        "mrp": 720.0,
+        "selling_price": 619.0,
+        "discount_percent": 14.03,
+        "last_scraped_at": "2026-04-28",
+        "live_pincodes": 2,
+        "total_pincodes": 7,
+        "out_of_stock_pincodes": [
+          "560001",
+          "560076",
+          "560095",
+          "560102",
+          "560103"
+        ]
+      }
+    ]
+  }
+]
